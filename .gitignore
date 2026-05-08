@@ -1,0 +1,19 @@
+# Dependencies
+/node_modules
+
+# Next.js
+/.next/
+/out/
+
+# Testes — relatório de cobertura
+/coverage/
+
+# Logs e segredos
+*.log
+npm-debug.log*
+.env
+.env*.local
+
+# Misc
+.DS_Store
+
